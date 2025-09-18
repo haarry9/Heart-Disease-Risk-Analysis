@@ -1,0 +1,39 @@
+Heart Disease Risk Analysis
+
+Dataset
+Heart Disease Dataset (Kaggle: Heart Disease)
+- Real-world healthcare dataset
+- Mix of categorical & numerical features
+- Useful for both classification (predicting disease presence) and clustering (finding hidden patient groups)
+
+Objectives
+1. Perform data preprocessing & EDA (missing values, scaling, encoding, correlations).
+2. Implement both supervised and unsupervised ML:
+- Random Forest Classifier (supervised)
+- K-Means Clustering (unsupervised)
+3. Apply evaluation metrics:
+- For classification: Accuracy, Precision, Recall, F1-score, ROC-AUC
+- For clustering: Elbow method, Silhouette Score, cluster visualization
+4. Compare results:
+- Which supervised model performs best?
+- What hidden clusters did you find, and how do they relate to disease presence?
+5. Present business/application insights:
+- “How can supervised prediction help in early diagnosis?”
+- “How can unsupervised clustering help in identifying patient sub-groups for better treatment?”
+
+Assignment Tasks
+1. Load & explore the dataset (basic stats, visualizations).
+2. Preprocess the data:
+- Handle missing values
+- Encode categorical variables
+- Scale features if needed
+3.Train & evaluate Random Forest Classifier.
+4. Apply K-Means clustering:
+- Use the Elbow Method to choose k
+- Evaluate clusters with Silhouette Score
+- Visualize clusters in 2D (PCA recommended)
+5. Compare supervised vs unsupervised insights.
+6. Write a report summarizing findings:
+- Key features affecting heart disease
+- Best-performing classification results
+- Meaningful clusters & their healthcare implications
